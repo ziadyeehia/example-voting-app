@@ -1,3 +1,32 @@
+## My DevOps setup
+
+Forked from `dockersamples/example-voting-app`. This is where I practised the whole path: local containers, my own image, Kubernetes, and CI.
+
+What I did:
+
+- Ran all five services locally with Docker Compose
+- Wrote my own `Dockerfile` and `.dockerignore` for the vote app
+- Built and pushed my own image to Docker Hub: `ziadyehia3/vote`
+- Deployed it to Kubernetes on minikube with a Deployment and a Service
+- Added liveness and readiness probes so Kubernetes restarts a broken pod by itself
+- Added a HorizontalPodAutoscaler that scales on CPU, and watched it scale to 5 replicas under load
+- Wrote a GitHub Actions workflow that builds and pushes the image on every push to main
+
+
+
+
+
+
+
+---
+
+
+
+
+
+
+
+
 # Example Voting App
 
 A simple distributed application running across multiple Docker containers.
